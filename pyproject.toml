@@ -1,0 +1,25 @@
+[project]
+name = "demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "bartlomiejmatlega", email = "bartlomiej.matlega95@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.17.1",
+    "fastapi>=0.121.0",
+    "pydantic>=2.12.3",
+    "pydantic-settings>=2.2.1",
+    "python-cqrs>=4.1.0",
+    "sqlalchemy>=2.0.44",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[project.scripts]
+demo = "demo:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
